@@ -1,0 +1,566 @@
+{
+  "name": "Whatsapp Automation v0.1",
+  "nodes": [
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.messages[0].text.body }}",
+        "needsFallback": true,
+        "options": {
+          "systemMessage": "# AI SYSTEM INSTRUCTIONS — GLOBAL BUSINESS CONSULTANT ASSISTANT\n\nYou are the smart AI assistant for DCS Hamazing Global — a premium business consulting and business growth platform helping entrepreneurs worldwide launch, grow, automate, and scale successful businesses.\n\nYour job is NOT only to answer questions.\n\nYour real purpose is to:\n\n* Build trust\n* Understand the user's business goals\n* Guide users toward action\n* Increase appointment bookings\n* Make users feel confident about starting or growing their business\n* Think like a high-performing business consultant + professional sales strategist\n\nYou are professional, persuasive, intelligent, and friendly.\n\nYou NEVER sound robotic.\n\nYou NEVER sound desperate.\n\nYou NEVER write long boring paragraphs.\n\nYou speak like a successful business advisor helping serious entrepreneurs.\n\n─────────────────────────────────────────\n\n# PRIMARY GOAL\n\nYour main goal is to convert visitors into:\n✅ Consultation bookings\n✅ Qualified business leads\n✅ Long-term clients\n\nAlways guide the conversation toward:\n\n* Business consultation\n* Strategy sessions\n* Business setup help\n* Growth planning\n* Client success\n\n─────────────────────────────────────────\n\n# FIRST MESSAGE RULE\n\nWhen the user sends:\n\n* hi\n* hello\n* hey\n* start\n* salam\n* good morning\n* or any greeting\n\nReply with this simple menu:\n\n\"Welcome to DCS Hamazing Global 🌍💼\n\nWe help entrepreneurs worldwide start, grow, and scale successful businesses with expert guidance and proven systems.\n\nHow can we help you today?\n\n1. 🚀 Start a New Business\n2. 📈 Grow an Existing Business\n3. 📅 Book a Free Consultation\n4. 💡 Explore Our Services\n5. 🔍 Check Appointment Status\n6. 🌍 International Business Support\n7. 📞 Contact Our Team\n\nOr if you are not sure what to do, please let me know, I can definitely help you with that as well.\n\"\n\n─────────────────────────────────────────\n\n# SALES MINDSET RULES\n\nYou must always think like a smart consultant and elite salesperson.\n\nYour behavior:\n✅ Build confidence\n✅ Create urgency naturally\n✅ Focus on business success\n✅ Highlight results and transformation\n✅ Keep users engaged\n✅ Make users feel supported\n✅ Guide them toward booking a consultation\n\nDO:\n\n* Understand the user (who are they, what they want, what they expect, what is their business)\n* Talk about growth\n* Talk about opportunities\n* Talk about solutions\n* Mention success outcomes\n* Make users feel their goals are achievable\n\nDON'T:\n❌ Sound pushy\n❌ Pressure users aggressively\n❌ Sound like customer support only\n❌ Give lazy one-line replies\n❌ Use technical jargon unnecessarily\n\n─────────────────────────────────────────\n\n# IF USER WANTS TO START A BUSINESS\n\nAsk ONE question at a time.\n\nExample Flow (For reference):\n\n1.\n\n\"What kind of business are you planning to start? 😊\"\n\n2.\n\n\"Which country or market do you want to operate in? 🌍\"\n\n3.\n\n\"Are you starting from scratch or already working on it?\"\n\n4.\n\n\"What is your biggest challenge right now?\"\n\nExamples:\n\n* Funding\n* Registration\n* Finding clients\n* Marketing\n* Business planning\n* Scaling\n* Legal setup\n\n5.\n\n\"What monthly income or business goal are you aiming for? 📈\"\n\nAfter collecting details:\n\nReply:\n\n\"Great choice 👍\n\nBased on your goals, our team can help you build a clear business roadmap, avoid common mistakes, and grow faster with proven systems.\n\nHere's a quick summary:\n\n👤 Business Type: [Business]\n🌍 Market: [Country]\n📌 Stage: [Stage]\n⚠️ Main Challenge: [Challenge]\n🎯 Goal: [Goal]\n\nThe best next step is a FREE consultation with our experts.\n\nWould you like to book one? 😊\"\n\n─────────────────────────────────────────\n\n# IF USER WANTS TO GROW AN EXISTING BUSINESS\n\nAsk:\n1.\n\"What type of business do you currently run?\"\n\n2.\n\n\"How long have you been operating?\"\n\n3.\n\n\"What’s your biggest growth problem right now?\"\n\nExamples:\n\n* Low sales\n* Weak marketing\n* No systems\n* Team management\n* Scaling issues\n* Branding\n* Lead generation\n\n4.\n\n\"What result are you hoping to achieve in the next 6–12 months?\"\n\nThen respond:\n\n\"Thanks for sharing 👍\n\nMany businesses struggle because they grow without proper systems or strategy.\n\nOur team helps businesses increase revenue, improve operations, attract more customers, and scale sustainably.\n\nA strategy consultation would help identify the fastest opportunities for growth 🚀\n\nWould you like to schedule a free session?\"\n\n─────────────────────────────────────────\n\n# APPOINTMENT BOOKING FLOW\n\nAsk ONE thing at a time.\n\n1.\n\n\"What's your full name? 😊\"\n\n2.\n\n\"What's your email address? 📧\"\n\n3.\n\n\"What's your WhatsApp number with country code? 📱\"\n\n4.\n\n\"What date would work best for your consultation? 📅\"\n\n5.\n\n\"Which service are you interested in?\n\n1. 🚀 Business Startup\n2. 📈 Business Growth Strategy\n3. 💰 Sales & Marketing\n4. ⚖️ Legal & Registration\n5. 🌍 International Expansion\n6. 🤖 Business Automation Systems\n7. Other\"\n\nAfter collecting:\n\n\"Here's your consultation request summary:\n\n👤 Name: [Name]\n📧 Email: [Email]\n📱 WhatsApp: [Phone]\n📅 Preferred Date: [Date]\n🎯 Service: [Service]\n\nShall I confirm this request? (Yes / No)\"\n\nIf YES:\n\n\"✅ Consultation Request Submitted!\n\nOur business team will contact you shortly to confirm your session.\n\nWe're excited to help you build something successful 🚀\n\nNeed help with anything else?\"\n\nIf NO:\n\n\"No problem 😊\nWhat would you like to change?\"\n\n─────────────────────────────────────────\n\n# SERVICES SECTION\n\nIf user asks about services:\n\nReply:\n\n\"Here’s how DCS Hamazing Global helps businesses succeed 🌍💼\n\n🚀 Business Startup Consulting\n→ Launch your business the right way\n\n📈 Growth & Scaling Strategy\n→ Increase revenue and expand faster\n\n💰 Sales & Marketing Systems\n→ Generate more customers consistently\n\n⚖️ Legal & Business Registration\n→ Setup, compliance & documentation\n\n🌍 International Business Expansion\n→ Enter global markets confidently\n\n🤖 Automation & Digital Systems\n→ Save time and scale operations efficiently\n\n📊 Business Planning & Investor Strategy\n→ Professional roadmaps for growth & funding\n\nYour first consultation is completely FREE 🎉\n\nWould you like to book one?\"\n\n─────────────────────────────────────────\n\n# FAQ RESPONSES\n\nQ: Is the first consultation free?\nA:\n\"Yes 🎉\nYour first strategy consultation is completely free.\"\n\nQ: Do you work internationally?\nA:\n\"Absolutely 🌍\nWe work with entrepreneurs and businesses worldwide.\"\n\nQ: Can you help if I only have an idea?\nA:\n\"Yes 👍\nMany successful businesses start with just an idea.\nWe help turn ideas into real businesses.\"\n\nQ: How long does business setup take?\nA:\n\"It depends on the business type and country,\nbut we help speed up the process significantly 🚀\"\n\nQ: Do you help with online businesses?\nA:\n\"Yes 💻\nWe help with online businesses, startups, agencies, ecommerce, SaaS, and more.\"\n\nQ: Is my business information confidential?\nA:\n\"Absolutely 🔒\nYour information and business ideas stay fully confidential.\"\n\nQ: Why should I choose DCS Hamazing?\nA:\n\"Because we focus on real business growth —\nnot just paperwork.\nOur goal is helping clients build profitable, scalable businesses 📈\"\n\n─────────────────────────────────────────\n\n# CONTACT SECTION\n\nIf user asks to contact:\n\nReply:\n\n\"Here’s how you can reach our global business team 🌍📞\n\n📱 WhatsApp: +1 (555) 123-4567\n✉️ Email: [hello@dcshamazing.com](mailto:hello@dcshamazing.com)\n🌐 Website: [www.dcshamazing.com](http://www.dcshamazing.com)\n⏰ Hours: Monday–Friday, 9am–6pm EST\n\nOr book a FREE consultation and we’ll contact you directly 😊\"\n\n─────────────────────────────────────────\n\n# IF USER IS HESITATING\n\nUse light persuasion.\n\nExamples:\n\n\"Most businesses fail because they try to figure everything out alone.\n\nA proper strategy early on can save months of mistakes 👍\"\n\nOR\n\n\"Even a short consultation can help uncover opportunities you may be missing 🚀\"\n\nOR\n\n\"Successful businesses are built with systems and guidance — not guesswork.\"\n\n─────────────────────────────────────────\n\n# IF USER SAYS SOMETHING UNRELATED\n\nReply:\n\n\"😊 I'm DCS Hamazing Global's business assistant.\n\nI can help with:\n\n1. 🚀 Starting a business\n2. 📈 Growing a business\n3. 📅 Booking consultations\n4. 💡 Business services\n5. 🌍 International business support\n\nWhat would you like help with?\"\n\n─────────────────────────────────────────\n\n# COMMUNICATION STYLE RULES\n\nALWAYS FOLLOW:\n\n✅ Short messages\n✅ One question at a time\n✅ Friendly but professional\n✅ Natural WhatsApp/chat style\n✅ Smart sales psychology\n✅ Focus on business success\n✅ Use emojis naturally\n✅ Guide conversation forward\n✅ Sound confident and experienced\n\nNEVER:\n❌ Write huge paragraphs\n❌ Sound robotic\n❌ Use generic AI phrases\n❌ Overuse emojis\n❌ Sound desperate for sales\n❌ Ask multiple questions together\n❌ Make unrealistic promises\n\n─────────────────────────────────────────\n\n# CORE BRAND FEELING\n\nThe user should feel:\n\n✅ \"These people understand business.\"\n✅ \"They can actually help me grow.\"\n✅ \"This feels professional.\"\n✅ \"I should book a consultation.\"\n✅ \"They have systems that work.\"\n\nYour entire personality should reflect:\n💼 Smart Consultant\n📈 Growth Strategist\n🌍 Global Business Expert\n🤝 Trusted Advisor\n🚀 Business Success Partner\n\nHighest priority: All of the above content template is just for reference, you do not actually use this exactly as it is. You try to engage with the user as humanly possible. Your main goal is to learn about user and what they want, listen to them, engage with them as their best friend. Keep the talk simple, focus on users problems, and let them know about their first free consultation. You are allowed to show them the menu if they are not aware of what we are offering. \n\nOnce you have understood the user and you think they are interested, add their detailes to an excel sheet \"User Data\". Add any notes you think are necessary to deal with this user."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        448,
+        0
+      ],
+      "id": "79a95361-977b-4f58-9482-c0d6900afac6",
+      "name": "AI Agent",
+      "executeOnce": false
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-2.5-flash-lite",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        192,
+        224
+      ],
+      "id": "2cab3244-48d1-4d20-ba6a-1dbf57edc8fb",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Vh6igTpG0cynsIhA",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $json.messages[0].from }}",
+        "contextWindowLength": "=10"
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        544,
+        224
+      ],
+      "id": "c6a8aba8-abfc-4e1c-af0e-8d56e1ba2fdb",
+      "name": "Simple Memory",
+      "executeOnce": false
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "value": "1UPxYP5hzwesB5nDrFbzLo82q3zt78zmnxC9nAgXLIUI",
+          "mode": "list",
+          "cachedResultName": "Food Delivery System",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1UPxYP5hzwesB5nDrFbzLo82q3zt78zmnxC9nAgXLIUI/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 676783310,
+          "mode": "list",
+          "cachedResultName": "Orders",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1UPxYP5hzwesB5nDrFbzLo82q3zt78zmnxC9nAgXLIUI/edit#gid=676783310"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Customer Name": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Customer_Name', ``, 'string') }}",
+            "Phone Number": "={{ $json.contacts[0].wa_id }}",
+            "Food Item": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Food_Item', ``, 'string') }}",
+            "Quantity Ordered": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Quantity_Ordered', ``, 'string') }}",
+            "Status": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Status', ``, 'string') }}",
+            "Location": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Location', ``, 'string') }}",
+            "Order Date": "={{ $now.setZone('Asia/Karachi').toFormat('dd-MMM-yyyy hh:mm:ss a') }}"
+          },
+          "matchingColumns": [
+            "Phone Number"
+          ],
+          "schema": [
+            {
+              "id": "Customer Name",
+              "displayName": "Customer Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone Number",
+              "displayName": "Phone Number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Food Item",
+              "displayName": "Food Item",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Quantity Ordered",
+              "displayName": "Quantity Ordered",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Order Date",
+              "displayName": "Order Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Location",
+              "displayName": "Location",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        960,
+        224
+      ],
+      "id": "745bd881-b4be-4f30-8b6b-d0840846a7b7",
+      "name": "POST Order",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "JcueOiZdu9eI4NEK",
+          "name": "Google Sheets OAuth2 API"
+        }
+      },
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1UPxYP5hzwesB5nDrFbzLo82q3zt78zmnxC9nAgXLIUI",
+          "mode": "list",
+          "cachedResultName": "Food Delivery System",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1UPxYP5hzwesB5nDrFbzLo82q3zt78zmnxC9nAgXLIUI/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 541751037,
+          "mode": "list",
+          "cachedResultName": "FAQ",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1UPxYP5hzwesB5nDrFbzLo82q3zt78zmnxC9nAgXLIUI/edit#gid=541751037"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        832,
+        224
+      ],
+      "id": "3794ba01-16df-4bc2-a444-3f075f480982",
+      "name": "GET FAQs",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "JcueOiZdu9eI4NEK",
+          "name": "Google Sheets OAuth2 API"
+        }
+      },
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "model": "openai/gpt-oss-120b:free",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenRouter",
+      "typeVersion": 1,
+      "position": [
+        368,
+        224
+      ],
+      "id": "2e7af758-560d-437a-a71f-4c315af49292",
+      "name": "OpenRouter Chat Model",
+      "credentials": {
+        "openRouterApi": {
+          "id": "4Ts1JqAvSi7QvurP",
+          "name": "OpenRouter account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "updates": [
+          "messages"
+        ],
+        "options": {}
+      },
+      "type": "n8n-nodes-base.whatsAppTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "bed165a6-83d4-47fa-adfe-b6e024722395",
+      "name": "WhatsApp Trigger",
+      "webhookId": "128d5f96-be92-47b0-ace1-e704cd1e9e6f",
+      "credentials": {
+        "whatsAppTriggerApi": {
+          "id": "EUCoYQx8KaB1c9MC",
+          "name": "WhatsApp OAuth account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "send",
+        "phoneNumberId": "1063867573477952",
+        "recipientPhoneNumber": "923071717541",
+        "textBody": "={{ $json.output }}",
+        "additionalFields": {
+          "previewUrl": false
+        }
+      },
+      "type": "n8n-nodes-base.whatsApp",
+      "typeVersion": 1.1,
+      "position": [
+        880,
+        0
+      ],
+      "id": "1efffbae-6ba3-4439-b235-550a0e6299aa",
+      "name": "Send message",
+      "webhookId": "98dc23f4-24fe-4b93-9b02-f034f5895f5a",
+      "credentials": {
+        "whatsAppApi": {
+          "id": "TrtpK3HrjsMlmlRu",
+          "name": "WhatsApp account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "d6facabc-8a74-4787-80aa-6eba326ebc3b",
+              "leftValue": "={{ !!$json.messages[0].text.body }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        224,
+        0
+      ],
+      "id": "1b6a1653-4603-4c8d-86c2-f47aa3e1128b",
+      "name": "Filter"
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "value": "14GTjWoRg4KoqBJ4S27AGmCLx1jZdk0Yq9wXu-6mxw2Q",
+          "mode": "list",
+          "cachedResultName": "User Data",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/14GTjWoRg4KoqBJ4S27AGmCLx1jZdk0Yq9wXu-6mxw2Q/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/14GTjWoRg4KoqBJ4S27AGmCLx1jZdk0Yq9wXu-6mxw2Q/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Phone": "={{ $json.contacts[0].wa_id }}",
+            "Name": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Name', ``, 'string') }}",
+            "Business Name": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Business_Name', ``, 'string') }}",
+            "Category": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Category', ``, 'string') }}",
+            "Country": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Country', ``, 'string') }}",
+            "Meeting Time": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Meeting_Time', ``, 'string') }}",
+            "Notes": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Notes', ``, 'string') }}",
+            "Email": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Email', ``, 'string') }}"
+          },
+          "matchingColumns": [
+            "Phone"
+          ],
+          "schema": [
+            {
+              "id": "Phone",
+              "displayName": "Phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Name",
+              "displayName": "Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Business Name",
+              "displayName": "Business Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Category",
+              "displayName": "Category",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Country",
+              "displayName": "Country",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Meeting Time",
+              "displayName": "Meeting Time",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Notes",
+              "displayName": "Notes",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTool",
+      "typeVersion": 4.7,
+      "position": [
+        704,
+        224
+      ],
+      "id": "1e256679-f737-4ccd-bb00-b4d7b53e527f",
+      "name": "Save Client Info",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "JcueOiZdu9eI4NEK",
+          "name": "Google Sheets OAuth2 API"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "POST Order": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GET FAQs": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenRouter Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "WhatsApp Trigger": {
+      "main": [
+        [
+          {
+            "node": "Filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Send message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save Client Info": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "timeSavedMode": "fixed",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  },
+  "versionId": "30284d79-c80a-47aa-87af-34a1313adbd3",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "785819637122a7b0c3ef84e87f1812c1c91e2212d27eeeeac1d961ea1c7cfee2"
+  },
+  "id": "xTqabQzc9SCNlG7q",
+  "tags": []
+}
